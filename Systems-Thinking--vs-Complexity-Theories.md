@@ -1,0 +1,1 @@
+See [Jurgen Appelo's talk](https://www.slideshare.net/jurgenappelo/complexity-thinking/160-jurgenappeloslidesharenetjurgenappelonoopnllinkedincominjurgenappelojurgennoopnl) 
