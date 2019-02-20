@@ -14,7 +14,6 @@ Understanding Systems
 1. The book [Thinking in Systems](http://donellameadows.org/systems-thinking-book-sale/)
 1. [A good list of resources](http://donellameadows.org/systems-thinking-resources/) on the Donella Meadows Project website.
 1. Other great videos can be found in the [Systems Thinking: CDC Videos](https://github.com/ogourment/SystemsThinkingMtl/wiki/Systems-Thinking:-CDC-Videos) page.
-1. [Creative Holism for Managers](https://www.goodreads.com/book/show/320470.Systems_Thinking) provides a nice history and summary of main Systems Thinking approaches.
 
 Changing Systems:
 ---
@@ -27,3 +26,9 @@ Systems Thinking in Action:
 ---
 
 1. [Russell Ackoff](https://vimeo.com/148192220) one of a series of "Taped" talks by Dr Ackoff for the Navy. In this one he tells a wonderful story of organizational creativity. [All videos](https://vimeo.com/marcpierson/videos)
+Books
+---
+
+1. [Creative Holism for Managers](https://www.goodreads.com/book/show/320470.Systems_Thinking) provides a nice history and summary of main Systems Thinking approaches.
+1. A curated list on [Goodreads](https://www.goodreads.com/list/show/90683.Systems_Thinking).
+
