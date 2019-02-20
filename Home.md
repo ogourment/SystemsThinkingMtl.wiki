@@ -21,3 +21,8 @@ Changing Systems:
 1. ["Dancing with Systems"](http://donellameadows.org/archives/dancing-with-systems/), article by Donnella Meadows (2001).
 1. Peter Senge: [Systems Thinking for a Better World](https://www.youtube.com/watch?v=0QtQqZ6Q5-o) - Aalto Systems Forum (2014)
 1. [Mastering System Change](https://ssir.org/articles/entry/mastering_system_change), by Christian Seelos & Johanna Mair - (2018)
+
+Systems Thinking in Action:
+---
+
+1. [Russell Ackoff](https://vimeo.com/148192220) one of a series of "Taped" talks by Dr Ackoff for the Navy. In this one he tells a wonderful story of organizational creativity. [All videos](https://vimeo.com/marcpierson/videos)
