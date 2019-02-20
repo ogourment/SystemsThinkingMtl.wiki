@@ -14,6 +14,7 @@ Understanding Systems
 1. The book [Thinking in Systems](http://donellameadows.org/systems-thinking-book-sale/)
 1. [A good list of resources](http://donellameadows.org/systems-thinking-resources/) on the Donella Meadows Project website.
 1. Other great videos can be found in the [Systems Thinking: CDC Videos](https://github.com/ogourment/SystemsThinkingMtl/wiki/Systems-Thinking:-CDC-Videos) page.
+1. [Creative Holism for Managers](https://www.goodreads.com/book/show/320470.Systems_Thinking) provides a nice history and summary of main Systems Thinking approaches.
 
 Changing Systems:
 ---
