@@ -10,8 +10,8 @@ Looking for the community?
 Understanding Systems
 ---
 
-1. Video: [A Systems Story - A short introduction to key systems thinking concepts](https://www.youtube.com/watch?v=rDxOyJxgJeA)
-1. The book [Thinking in Systems](http://donellameadows.org/systems-thinking-book-sale/)
+1. Video: [A Systems Story - A short introduction to key systems thinking concepts](https://www.youtube.com/watch?v=rDxOyJxgJeA) (2014)
+1. The book [Thinking in Systems](http://donellameadows.org/systems-thinking-book-sale/) (2008)
 1. [A good list of resources](http://donellameadows.org/systems-thinking-resources/) on the Donella Meadows Project website.
 1. Other great videos can be found in the [Systems Thinking: CDC Videos](https://github.com/ogourment/SystemsThinkingMtl/wiki/Systems-Thinking:-CDC-Videos) page.
 
@@ -26,6 +26,8 @@ Systems Thinking in Action:
 ---
 
 1. [Russell Ackoff](https://vimeo.com/148192220) one of a series of "Taped" talks by Dr Ackoff for the Navy. In this one he tells a wonderful story of organizational creativity. [All videos](https://vimeo.com/marcpierson/videos)
+1. [The Systems Thinker (Pegasus Communications)](https://thesystemsthinker.com/about/) (Archive, 2001-2019)
+
 Books
 ---
 
