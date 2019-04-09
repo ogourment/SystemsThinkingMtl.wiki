@@ -1,4 +1,4 @@
-(From "Thinking in Systems, A Primer" (c) 2008 by Sustainability Institute) [https://books.google.ca/books?id=CpbLAgAAQBAJ&pg=PA109&lpg=PA109&source=bl&ots=Lzocr5pyQX&sig=ACfU3U3XWqOyREtGKncM_ruSlrdq_yBjXw&hl=en&sa=X&ved=2ahUKEwiztdqBnMPhAhWmrFkKHR-9AWIQ6AEwAHoECAkQAQ#v=onepage&q&f=false](extract)
+[From "Thinking in Systems, A Primer" (c) 2008 by Sustainability Institute](https://books.google.ca/books?id=CpbLAgAAQBAJ&pg=PA109&lpg=PA109&source=bl&ots=Lzocr5pyQX&sig=ACfU3U3XWqOyREtGKncM_ruSlrdq_yBjXw&hl=en&sa=X&ved=2ahUKEwiztdqBnMPhAhWmrFkKHR-9AWIQ6AEwAHoECAkQAQ#v=onepage&q&f=false)
 
 Near Amsterdam, there is a suburb of single-family houses all built at the
 same time, all alike. Well, nearly alike. For unknown reasons it happened
